@@ -1,0 +1,7 @@
+# Tooling downloaded for headless builds (JDK + SDK); use Android Studio’s JDK/SDK if preferred
+.jdk/
+.android-sdk/
+
+.gradle/
+**/build/
+local.properties
