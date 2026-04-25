@@ -165,18 +165,6 @@ This app is strictly for:
 
 ---
 
-## 📸 Screenshots (Add Later)
-
-> Add app screenshots here for better presentation
-
-Example:
-
-```id="b49dz3"
-![Home Screen](screenshots/home.png)
-```
-
----
-
 ## 🧪 Future Improvements
 
 * Real-time network monitoring (safe APIs)
